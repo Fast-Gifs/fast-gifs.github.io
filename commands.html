@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FastGifs commands and shortcuts.">
+  <meta name="theme-color" content="#0f6ea8">
+  <title>FastGifs Commands</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="FastGifs home">
+        <img class="brand-logo" src="assets/logo.svg" alt="FastGifs logo">
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a class="is-current" href="commands.html">Commands</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a class="nav-button" href="https://discord.gg/paVSVqT5kA" target="_blank" rel="noreferrer">Support Server</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-card">
+        <div class="page-intro">
+          <p class="section-kicker">Commands</p>
+          <h1>FastGifs command reference.</h1>
+          <p>
+            The bot keeps its command set small. Most workflows start with a file attachment and one slash command.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Command</th>
+                <th scope="col">Purpose</th>
+                <th scope="col">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>/gif</code></td>
+                <td>Convert an image or video into a GIF.</td>
+                <td>Requires a media attachment.</td>
+              </tr>
+              <tr>
+                <td><code>/caption</code></td>
+                <td>Convert media into a captioned GIF.</td>
+                <td>Requires caption text. Supports font and color choices.</td>
+              </tr>
+              <tr>
+                <td><code>/crop</code></td>
+                <td>Center-crop media before GIF conversion.</td>
+                <td>Supports square, portrait, story, and landscape presets.</td>
+              </tr>
+              <tr>
+                <td><code>/messagebox</code></td>
+                <td>Overlay a message box on an image or video.</td>
+                <td>Supports style presets.</td>
+              </tr>
+              <tr>
+                <td><code>/help</code></td>
+                <td>Show usage details and shortcuts.</td>
+                <td>Useful for quick in-app guidance.</td>
+              </tr>
+              <tr>
+                <td><code>Convert to GIF</code></td>
+                <td>Message context menu command.</td>
+                <td>Runs directly on the selected message attachment.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="page-card">
+        <div class="section-heading">
+          <p class="section-kicker">Options</p>
+          <h2>Shared video controls.</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Option</th>
+                <th scope="col">Use</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>file</code></td>
+                <td>Select the image or video to process.</td>
+              </tr>
+              <tr>
+                <td><code>start</code></td>
+                <td>Set the video start time in seconds.</td>
+              </tr>
+              <tr>
+                <td><code>duration</code></td>
+                <td>Set clip length. The configured max is 15 seconds.</td>
+              </tr>
+              <tr>
+                <td><code>speed</code></td>
+                <td>Adjust playback speed from 0.25x to 4x.</td>
+              </tr>
+              <tr>
+                <td><code>reverse</code></td>
+                <td>Reverse the clip before conversion.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="page-card">
+        <div class="section-heading">
+          <p class="section-kicker">Shortcuts</p>
+          <h2>Additional ways to use the bot.</h2>
+        </div>
+
+        <ul class="simple-list">
+          <li>Mention the bot in a message with exactly one image and it will reply with a GIF.</li>
+          <li>Reply to a message with exactly one image, mention the bot in your reply, and it will convert that image.</li>
+          <li>Use the message context menu action for direct message-based conversion.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
